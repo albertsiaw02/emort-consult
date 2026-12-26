@@ -1,9 +1,14 @@
 <template>
-  <section class="min-h-[calc(100vh-4rem)] flex items-center py-20 bg-white">
-    <div class="max-w-5xl w-full mx-auto px-4 sm:px-6">
-      <!-- Section Header -->
+  <section class="relative min-h-[calc(100vh-4.5rem)] flex items-center py-16 bg-white overflow-hidden">
+    <!-- Decorative circles & dots -->
+    <div class="absolute -left-24 top-16 w-64 h-64 rounded-full border border-[#E88D82]/50 pointer-events-none"></div>
+    <div class="absolute -right-20 bottom-12 w-56 h-56 rounded-full border border-[#68C38E]/50 pointer-events-none"></div>
+    <span class="absolute top-20 right-16 w-2.5 h-2.5 rounded-full bg-[#F5A623]/80 pointer-events-none"></span>
+    <span class="absolute bottom-24 left-16 w-2.5 h-2.5 rounded-full bg-[#19A9E5]/80 pointer-events-none"></span>
+
+    <div class="max-w-5xl w-full mx-auto px-4 sm:px-6 relative z-10">
+      <!-- Section Header (no tiny eyebrow) -->
       <div class="text-center mb-8">
-        <p class="text-[11px] font-semibold text-slate-500 uppercase tracking-wider mb-1">Our work</p>
         <h2 class="text-2xl sm:text-3xl font-extrabold text-[#0F213B] max-w-md mx-auto leading-tight">
           Research Support That Delivers Quality Results
         </h2>
@@ -29,20 +34,39 @@
         </button>
       </div>
 
-      <!-- 2x2 Gallery Grid with Central EMRC Badge -->
+      <!-- 2x2 Gallery Grid with Outer-Corner Cutouts & Central EMRC Logo (no card) -->
       <div class="relative max-w-3xl mx-auto">
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
           <div
-            v-for="item in filteredItems"
+            v-for="(item, idx) in items"
             :key="item.label"
-            class="h-48 sm:h-56 rounded-3xl bg-[#D6DFEE] flex items-center justify-center p-4 text-center"
+            class="relative h-48 sm:h-56 rounded-3xl bg-[#D6DFEE] flex items-center justify-center p-4 text-center overflow-hidden transition-opacity duration-200"
+            :class="activeTab === 'All' || activeTab === item.category ? 'opacity-100' : 'opacity-35'"
           >
-            <span class="text-xs font-medium text-slate-600">{{ item.label }}</span>
+            <!-- Outer corner white cutout notches matching the UI (deeper) -->
+            <span
+              v-if="idx === 0"
+              class="hidden sm:block absolute top-0 left-0 w-16 h-10 bg-white rounded-br-3xl"
+            ></span>
+            <span
+              v-if="idx === 1"
+              class="hidden sm:block absolute top-0 right-0 w-16 h-10 bg-white rounded-bl-3xl"
+            ></span>
+            <span
+              v-if="idx === 2"
+              class="hidden sm:block absolute bottom-0 left-0 w-16 h-10 bg-white rounded-tr-3xl"
+            ></span>
+            <span
+              v-if="idx === 3"
+              class="hidden sm:block absolute bottom-0 right-0 w-16 h-10 bg-white rounded-tl-3xl"
+            ></span>
+
+            <span class="text-xs font-medium text-slate-600 relative z-10">{{ item.label }}</span>
           </div>
         </div>
 
-        <!-- Central EMRC Badge with wide white cutout -->
-        <div class="hidden sm:flex absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 bg-white rounded-2xl px-6 py-4 shadow-[0_4px_20px_rgba(15,33,59,0.06)] items-center gap-3 z-10">
+        <!-- Central EMRC Logo (no card/shadow, sits directly in the middle) -->
+        <div class="hidden sm:flex absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 bg-white rounded-2xl px-6 py-4 items-center gap-3 z-10">
           <span class="w-9 h-9 rounded-lg bg-[#0F213B] text-[#E5A93C] flex items-center justify-center shrink-0">
             <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
               <path stroke-linecap="round" stroke-linejoin="round" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z" />

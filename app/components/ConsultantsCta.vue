@@ -1,7 +1,7 @@
 <template>
   <section class="py-12 bg-white">
     <div class="max-w-5xl mx-auto px-4 sm:px-6">
-      <div class="bg-[#0F213B] rounded-2xl px-8 py-10 sm:px-12 sm:py-12 flex flex-col md:flex-row items-center justify-between gap-8 text-white">
+      <div class="bg-[#0F213B] rounded-none px-8 py-10 sm:px-12 sm:py-12 flex flex-col md:flex-row items-center justify-between gap-8 text-white">
         <div class="max-w-md">
           <h2 class="text-2xl sm:text-3xl font-extrabold leading-tight mb-3">
             Speak with Our Research Consultants Today
@@ -25,8 +25,12 @@
           </div>
         </div>
 
-        <div class="w-40 h-40 sm:w-44 sm:h-44 rounded-full bg-[#D6DFEE] flex items-center justify-center shrink-0">
-          <span class="text-xs font-medium text-slate-600">Photo: consultant</span>
+        <div class="w-40 h-40 sm:w-44 sm:h-44 rounded-full overflow-hidden shrink-0 border-4 border-white/15">
+          <img
+            src="~/assets/images/handskake.jpg"
+            alt="Research consultant handshake"
+            class="w-full h-full object-cover"
+          />
         </div>
       </div>
     </div>

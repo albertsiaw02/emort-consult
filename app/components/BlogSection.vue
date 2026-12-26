@@ -1,9 +1,12 @@
 <template>
-  <section id="blog" class="min-h-[calc(100vh-4rem)] flex items-center py-20 bg-white">
-    <div class="max-w-5xl w-full mx-auto px-4 sm:px-6">
+  <section id="blog" class="relative min-h-[calc(100vh-4.5rem)] flex items-center py-20 bg-white overflow-hidden">
+    <!-- Decorative circles & dots -->
+    <div class="absolute -right-24 top-12 w-64 h-64 rounded-full border border-[#68C38E]/45 pointer-events-none"></div>
+    <span class="absolute bottom-16 left-12 w-2.5 h-2.5 rounded-full bg-[#19A9E5]/80 pointer-events-none"></span>
+
+    <div class="max-w-5xl w-full mx-auto px-4 sm:px-6 relative z-10">
       <!-- Section Header -->
       <div class="text-center mb-10">
-        <p class="text-[11px] font-semibold text-slate-500 uppercase tracking-wider mb-1">Blog</p>
         <h2 class="text-2xl sm:text-3xl font-extrabold text-[#0F213B] max-w-md mx-auto leading-tight">
           Insights, Tips, and the Latest in Research
         </h2>
@@ -17,7 +20,7 @@
           :key="post.title"
           class="flex flex-col"
         >
-          <div class="h-44 rounded-xl bg-[#D6DFEE] flex items-center justify-center mb-4">
+          <div class="h-44 rounded-none bg-[#D6DFEE] flex items-center justify-center mb-4">
             <span class="text-xs font-medium text-slate-600">Photo</span>
           </div>
           <p class="text-[11px] text-slate-400 mb-1.5">

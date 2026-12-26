@@ -1,9 +1,12 @@
 <template>
-  <section class="min-h-[calc(100vh-4rem)] flex items-center py-20 bg-[#F3F5F8]">
-    <div class="max-w-3xl w-full mx-auto px-4 sm:px-6">
+  <section class="relative min-h-[calc(100vh-4.5rem)] flex items-center py-20 bg-[#F3F5F8] overflow-hidden">
+    <!-- Decorative circles & dots -->
+    <div class="absolute -right-24 top-16 w-64 h-64 rounded-full border border-[#68C38E]/45 pointer-events-none"></div>
+    <span class="absolute bottom-20 left-16 w-2.5 h-2.5 rounded-full bg-[#E84C3D]/80 pointer-events-none"></span>
+
+    <div class="max-w-3xl w-full mx-auto px-4 sm:px-6 relative z-10">
       <!-- Section Header -->
       <div class="text-center mb-10">
-        <p class="text-[11px] font-semibold text-slate-500 uppercase tracking-wider mb-1">Good to know</p>
         <h2 class="text-2xl sm:text-3xl font-extrabold text-[#0F213B]">Common questions</h2>
         <div class="w-8 h-0.5 bg-[#E5A93C] mx-auto mt-2.5 rounded-full"></div>
       </div>
@@ -13,7 +16,7 @@
         <div
           v-for="(faq, index) in faqs"
           :key="faq.question"
-          class="bg-white rounded-lg border border-slate-100 shadow-[0_1px_4px_rgba(15,33,59,0.03)] overflow-hidden"
+          class="bg-white rounded-none border border-slate-100 shadow-[0_1px_4px_rgba(15,33,59,0.03)] overflow-hidden"
         >
           <button
             type="button"
