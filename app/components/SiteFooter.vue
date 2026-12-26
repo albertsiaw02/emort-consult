@@ -26,7 +26,7 @@
             type="submit"
             class="w-full sm:w-auto h-10 px-6 rounded-full bg-[#E5A93C] hover:bg-[#D4972B] text-[#0F213B] text-xs font-extrabold uppercase tracking-wide transition-colors cursor-pointer shrink-0"
           >
-            SUBSCRIBE ME
+            SUBSCRIBE
           </button>
         </form>
         <p v-if="newsletterSubscribed" class="text-xs text-emerald-300 mt-2">
@@ -51,8 +51,8 @@
     <!-- Main Dark Footer -->
     <div class="bg-[#0B1B32] pt-10 pb-8 px-4 sm:px-6">
       <div class="max-w-6xl mx-auto">
-        <!-- 4-Column Links + Club Form -->
-        <div class="grid grid-cols-2 md:grid-cols-4 gap-8 mb-14 text-xs">
+        <!-- 4-Column Links + Contact Info -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-8 mb-14 text-xs">
           <div>
             <h3 class="font-bold uppercase tracking-wider text-white mb-4">SERVICES</h3>
             <ul class="space-y-2 text-slate-300">
@@ -85,28 +85,21 @@
             </ul>
           </div>
 
-          <div class="col-span-2 md:col-span-1">
-            <h3 class="font-bold uppercase tracking-wider text-white mb-3">JOIN THE EMRC CLUB</h3>
-            <p class="text-[11px] text-slate-300 leading-relaxed mb-3">
-              Receive exclusive research tips and mentorship updates from EMRC. It's free!
-            </p>
-            <form @submit.prevent="subscribeClub" class="flex items-center gap-2 mb-2">
-              <input
-                v-model="clubEmail"
-                type="email"
-                required
-                placeholder="E-mail"
-                class="w-full h-8 px-3 rounded-full bg-white/10 border border-white/15 text-white placeholder-slate-400 text-[11px] focus:outline-none focus:border-[#E5A93C]"
-              />
-              <button
-                type="submit"
-                class="h-8 px-4 rounded-full bg-[#E5A93C] hover:bg-[#D4972B] text-[#0F213B] text-[10px] font-extrabold uppercase transition-colors cursor-pointer shrink-0"
-              >
-                SUBMIT
-              </button>
-            </form>
-            <p v-if="clubSubscribed" class="text-[11px] text-emerald-300 mb-1">Joined!</p>
-            <p class="text-[10px] text-slate-400">By signing up, you agree to our privacy policy.</p>
+          <div>
+            <h3 class="font-bold uppercase tracking-wider text-white mb-4">CONTACT &amp; HOURS</h3>
+            <ul class="space-y-2 text-slate-300 mb-4">
+              <li>Phone: [PHONE NUMBER]</li>
+              <li>WhatsApp: [WHATSAPP NUMBER]</li>
+              <li>Email: [EMAIL ADDRESS]</li>
+              <li>Mon - Fri: 9am - 6pm</li>
+              <li>Evenings &amp; Weekends: By appointment</li>
+            </ul>
+            <NuxtLink
+              to="/contact"
+              class="inline-flex items-center justify-center px-4 py-2 rounded-full bg-[#E5A93C] hover:bg-[#D4972B] text-[#0F213B] text-[11px] font-extrabold uppercase tracking-wide transition-colors"
+            >
+              Book Consultation
+            </NuxtLink>
           </div>
         </div>
 
@@ -135,16 +128,9 @@ import { ref } from 'vue'
 
 const newsletterEmail = ref('')
 const newsletterSubscribed = ref(false)
-const clubEmail = ref('')
-const clubSubscribed = ref(false)
 
 const subscribeNewsletter = () => {
   newsletterSubscribed.value = true
   newsletterEmail.value = ''
-}
-
-const subscribeClub = () => {
-  clubSubscribed.value = true
-  clubEmail.value = ''
 }
 </script>

@@ -9,24 +9,37 @@
       <span class="hidden sm:block absolute top-28 right-1/4 w-2.5 h-2.5 rounded-full bg-[#E5A93C]/70 pointer-events-none"></span>
       <span class="hidden sm:block absolute bottom-32 right-16 w-2 h-2 rounded-full bg-[#19A9E5]/70 pointer-events-none"></span>
 
-      <!-- Hero Content -->
-      <div class="max-w-6xl mx-auto px-4 sm:px-6 pt-16 pb-28 md:pt-20 md:pb-32 relative z-10 w-full">
-        <div class="max-w-xl transition-opacity duration-500">
-          <p class="text-[11px] font-semibold tracking-[0.18em] uppercase text-slate-300 mb-3">
-            {{ activeSlide.eyebrow }}
-          </p>
-          <h1 class="text-4xl sm:text-5xl font-extrabold leading-[1.12] tracking-tight mb-4">
-            {{ activeSlide.title }}
-          </h1>
-          <p class="text-sm sm:text-base text-slate-300 leading-relaxed mb-7 max-w-md">
-            {{ activeSlide.subtitle }}
-          </p>
-          <a
-            href="/#services"
-            class="inline-flex items-center justify-center px-6 py-2.5 rounded-md bg-[#1D5BD6] hover:bg-[#174BB5] text-white text-xs sm:text-sm font-semibold transition-colors shadow-sm"
+      <!-- Sliding Hero Content -->
+      <div class="w-full overflow-hidden relative z-10">
+        <div
+          class="flex transition-transform duration-700 ease-in-out"
+          :style="{ transform: `translateX(-${currentSlide * 100}%)` }"
+        >
+          <div
+            v-for="slide in slides"
+            :key="slide.title"
+            class="w-full shrink-0"
           >
-            Our services
-          </a>
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 pt-16 pb-28 md:pt-20 md:pb-32">
+              <div class="max-w-xl">
+                <p class="text-[11px] font-semibold tracking-[0.18em] uppercase text-slate-300 mb-3">
+                  {{ slide.eyebrow }}
+                </p>
+                <h1 class="text-4xl sm:text-5xl font-extrabold leading-[1.12] tracking-tight mb-4">
+                  {{ slide.title }}
+                </h1>
+                <p class="text-sm sm:text-base text-slate-300 leading-relaxed mb-7 max-w-md">
+                  {{ slide.subtitle }}
+                </p>
+                <NuxtLink
+                  to="/services"
+                  class="inline-flex items-center justify-center px-6 py-2.5 rounded-md bg-[#1D5BD6] hover:bg-[#174BB5] text-white text-xs sm:text-sm font-semibold transition-colors shadow-sm"
+                >
+                  Our services
+                </NuxtLink>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
     </div>
