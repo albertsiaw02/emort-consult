@@ -1,6 +1,10 @@
 <template>
-  <section id="contact" class="min-h-[calc(100vh-4rem)] flex items-center py-20 bg-white">
-    <div class="max-w-5xl w-full mx-auto px-4 sm:px-6 grid grid-cols-1 md:grid-cols-2 gap-12 items-start">
+  <section id="contact" class="relative min-h-[calc(100vh-4.5rem)] flex items-center py-20 bg-white overflow-hidden">
+    <!-- Decorative circles & dots -->
+    <div class="absolute -left-24 bottom-8 w-64 h-64 rounded-full border border-[#E88D82]/45 pointer-events-none"></div>
+    <span class="absolute top-16 right-20 w-2.5 h-2.5 rounded-full bg-[#77B943]/80 pointer-events-none"></span>
+
+    <div class="max-w-5xl w-full mx-auto px-4 sm:px-6 grid grid-cols-1 md:grid-cols-2 gap-12 items-start relative z-10">
       <!-- Left: Contact Details -->
       <div>
         <h2 class="text-2xl sm:text-3xl font-extrabold text-[#0F213B] leading-tight mb-5">

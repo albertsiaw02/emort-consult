@@ -1,9 +1,14 @@
 <template>
-  <section id="services" class="min-h-[calc(100vh-4rem)] flex items-center py-20 bg-[#F3F5F8]">
-    <div class="max-w-6xl w-full mx-auto px-4 sm:px-6">
+  <section id="services" class="relative min-h-[calc(100vh-4.5rem)] flex items-center py-20 bg-[#F3F5F8] overflow-hidden">
+    <!-- Decorative circles & dots -->
+    <div class="absolute -right-24 -top-16 w-72 h-72 rounded-full border border-[#E88D82]/40 pointer-events-none"></div>
+    <div class="absolute -left-20 -bottom-16 w-60 h-60 rounded-full border border-[#68C38E]/40 pointer-events-none"></div>
+    <span class="absolute top-16 left-12 w-2.5 h-2.5 rounded-full bg-[#F5A623]/80 pointer-events-none"></span>
+    <span class="absolute bottom-16 right-16 w-2.5 h-2.5 rounded-full bg-[#19A9E5]/80 pointer-events-none"></span>
+
+    <div class="max-w-6xl w-full mx-auto px-4 sm:px-6 relative z-10">
       <!-- Section Header -->
       <div class="text-center mb-12">
-        <p class="text-[11px] font-semibold text-slate-500 uppercase tracking-wider mb-1">What we do</p>
         <h2 class="text-2xl sm:text-3xl font-extrabold text-[#0F213B]">Our services</h2>
         <div class="w-8 h-0.5 bg-[#E5A93C] mx-auto mt-2.5 rounded-full"></div>
       </div>
@@ -13,7 +18,7 @@
         <div
           v-for="service in services"
           :key="service.title"
-          class="bg-white rounded-xl p-6 shadow-[0_2px_12px_rgba(15,33,59,0.04)] border border-slate-100 hover:shadow-[0_8px_24px_rgba(15,33,59,0.08)] transition-shadow flex flex-col justify-between"
+          class="bg-white rounded-none p-6 shadow-[0_2px_12px_rgba(15,33,59,0.04)] border border-slate-100 hover:shadow-[0_8px_24px_rgba(15,33,59,0.08)] transition-shadow flex flex-col justify-between"
         >
           <div>
             <div class="w-10 h-10 rounded-lg bg-[#FDF3E3] text-[#C88A22] flex items-center justify-center mb-4">

@@ -1,9 +1,12 @@
 <template>
-  <section class="min-h-[calc(100vh-4rem)] flex items-center py-20 bg-white">
-    <div class="max-w-5xl w-full mx-auto px-4 sm:px-6">
+  <section class="relative min-h-[calc(100vh-4.5rem)] flex items-center py-20 bg-white overflow-hidden">
+    <!-- Decorative circles & dots -->
+    <div class="absolute -left-24 top-1/2 -translate-y-1/2 w-56 h-56 rounded-full border border-[#E88D82]/45 pointer-events-none"></div>
+    <span class="absolute top-16 right-20 w-2.5 h-2.5 rounded-full bg-[#77B943]/80 pointer-events-none"></span>
+
+    <div class="max-w-5xl w-full mx-auto px-4 sm:px-6 relative z-10">
       <!-- Section Header -->
       <div class="text-center mb-14">
-        <p class="text-[11px] font-semibold text-slate-500 uppercase tracking-wider mb-1">Simple steps</p>
         <h2 class="text-2xl sm:text-3xl font-extrabold text-[#0F213B]">How it works</h2>
         <div class="w-8 h-0.5 bg-[#E5A93C] mx-auto mt-2.5 rounded-full"></div>
       </div>

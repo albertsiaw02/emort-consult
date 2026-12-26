@@ -1,7 +1,7 @@
 <template>
-  <section id="home" class="relative min-h-[calc(100vh-4rem)] flex flex-col justify-center">
-    <!-- Hero Background -->
-    <div class="relative bg-gradient-to-r from-[#0B1B32] via-[#102542] to-[#16345E] text-white overflow-hidden">
+  <section id="home" class="relative min-h-screen flex flex-col justify-between pb-6">
+    <!-- Hero Background starting from exact top of page -->
+    <div class="relative flex-1 flex items-center bg-linear-to-r from-[#0B1B32] via-[#102542] to-[#16345E] text-white overflow-hidden pt-16">
       <!-- Subtle decorative radial glow -->
       <div class="absolute inset-0 bg-[radial-gradient(circle_at_75%_35%,rgba(29,91,214,0.22),transparent_55%)] pointer-events-none"></div>
 
@@ -32,13 +32,13 @@
       <div class="max-w-6xl mx-auto px-4 sm:px-6 pt-16 pb-28 md:pt-20 md:pb-32 relative z-10">
         <div class="max-w-xl">
           <p class="text-[11px] font-semibold tracking-[0.18em] uppercase text-slate-300 mb-3">
-            {{ slides[currentSlide].eyebrow }}
+            {{ activeSlide.eyebrow }}
           </p>
           <h1 class="text-4xl sm:text-5xl font-extrabold leading-[1.12] tracking-tight mb-4">
-            {{ slides[currentSlide].title }}
+            {{ activeSlide.title }}
           </h1>
           <p class="text-sm sm:text-base text-slate-300 leading-relaxed mb-7 max-w-md">
-            {{ slides[currentSlide].subtitle }}
+            {{ activeSlide.subtitle }}
           </p>
           <a
             href="#services"
@@ -57,7 +57,7 @@
 
     <!-- Floating 3-Card Feature Strip -->
     <div class="max-w-5xl mx-auto px-4 sm:px-6 -mt-14 relative z-20">
-      <div class="bg-white rounded-xl shadow-[0_12px_35px_rgba(15,33,59,0.08)] border border-slate-100 grid grid-cols-1 md:grid-cols-3 divide-y md:divide-y-0 md:divide-x divide-slate-100">
+      <div class="bg-white rounded-none shadow-[0_12px_35px_rgba(15,33,59,0.08)] border border-slate-100 grid grid-cols-1 md:grid-cols-3 divide-y md:divide-y-0 md:divide-x divide-slate-100">
         <!-- Card 1 -->
         <div class="p-6 flex items-start gap-4">
           <div class="w-10 h-10 rounded-lg bg-[#1D5BD6]/10 text-[#1D5BD6] flex items-center justify-center shrink-0">
@@ -118,7 +118,7 @@
 </template>
 
 <script setup lang="ts">
-import { ref } from 'vue'
+import { computed, ref } from 'vue'
 
 const slides = [
   {
@@ -131,9 +131,10 @@ const slides = [
     title: 'Confidence From Topic to Mock Viva',
     subtitle: 'Practical one-to-one coaching in quantitative, qualitative, and mixed methods.',
   },
-]
+] as const
 
 const currentSlide = ref(0)
+const activeSlide = computed(() => slides[currentSlide.value] ?? slides[0])
 
 const nextSlide = () => {
   currentSlide.value = (currentSlide.value + 1) % slides.length
