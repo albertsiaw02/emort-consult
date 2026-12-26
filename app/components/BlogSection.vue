@@ -30,12 +30,12 @@
             {{ post.title }}
           </h3>
           <div>
-            <a
-              href="#contact"
+            <NuxtLink
+              to="/blog"
               class="inline-flex items-center justify-center px-4 py-1.5 rounded-md bg-[#0F213B] hover:bg-[#19335A] text-white text-[11px] font-semibold transition-colors"
             >
               Read more
-            </a>
+            </NuxtLink>
           </div>
         </article>
       </div>

@@ -65,9 +65,6 @@
               fill="#1F4373"
             />
           </svg>
-          <span class="absolute top-[52%] left-[58%] -translate-x-1/2 -translate-y-1/2 text-xs font-medium text-white/95 text-center whitespace-nowrap">
-            Photo: researchers or trainees
-          </span>
         </div>
       </div>
     </div>

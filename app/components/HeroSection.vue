@@ -2,35 +2,16 @@
   <section id="home" class="relative min-h-screen flex flex-col justify-between pb-6">
     <!-- Hero Background starting from exact top of page -->
     <div class="relative flex-1 flex items-center bg-linear-to-r from-[#0B1B32] via-[#102542] to-[#16345E] text-white overflow-hidden pt-16">
-      <!-- Subtle decorative radial glow -->
+      <!-- Subtle decorative radial glow & circles/dots -->
       <div class="absolute inset-0 bg-[radial-gradient(circle_at_75%_35%,rgba(29,91,214,0.22),transparent_55%)] pointer-events-none"></div>
-
-      <!-- Left / Right Carousel Arrows -->
-      <button
-        type="button"
-        @click="prevSlide"
-        aria-label="Previous slide"
-        class="hidden md:flex absolute left-4 lg:left-6 top-1/2 -translate-y-1/2 z-10 w-9 h-9 rounded-full border border-white/20 bg-white/5 hover:bg-white/15 items-center justify-center text-white/80 transition-colors cursor-pointer"
-      >
-        <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-          <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7" />
-        </svg>
-      </button>
-
-      <button
-        type="button"
-        @click="nextSlide"
-        aria-label="Next slide"
-        class="hidden md:flex absolute right-4 lg:right-6 top-1/2 -translate-y-1/2 z-10 w-9 h-9 rounded-full border border-white/20 bg-white/5 hover:bg-white/15 items-center justify-center text-white/80 transition-colors cursor-pointer"
-      >
-        <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-          <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
-        </svg>
-      </button>
+      <div class="hidden sm:block absolute -right-24 -top-24 w-96 h-96 rounded-full border border-white/10 pointer-events-none"></div>
+      <div class="hidden sm:block absolute right-24 bottom-24 w-48 h-48 rounded-full border border-[#E5A93C]/20 pointer-events-none"></div>
+      <span class="hidden sm:block absolute top-28 right-1/4 w-2.5 h-2.5 rounded-full bg-[#E5A93C]/70 pointer-events-none"></span>
+      <span class="hidden sm:block absolute bottom-32 right-16 w-2 h-2 rounded-full bg-[#19A9E5]/70 pointer-events-none"></span>
 
       <!-- Hero Content -->
-      <div class="max-w-6xl mx-auto px-4 sm:px-6 pt-16 pb-28 md:pt-20 md:pb-32 relative z-10">
-        <div class="max-w-xl">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 pt-16 pb-28 md:pt-20 md:pb-32 relative z-10 w-full">
+        <div class="max-w-xl transition-opacity duration-500">
           <p class="text-[11px] font-semibold tracking-[0.18em] uppercase text-slate-300 mb-3">
             {{ activeSlide.eyebrow }}
           </p>
@@ -41,17 +22,12 @@
             {{ activeSlide.subtitle }}
           </p>
           <a
-            href="#services"
+            href="/#services"
             class="inline-flex items-center justify-center px-6 py-2.5 rounded-md bg-[#1D5BD6] hover:bg-[#174BB5] text-white text-xs sm:text-sm font-semibold transition-colors shadow-sm"
           >
             Our services
           </a>
         </div>
-
-        <!-- Subtle background photo caption -->
-        <p class="hidden sm:block absolute right-6 bottom-16 text-[11px] text-white/40 italic">
-          Background photo: campus or library
-        </p>
       </div>
     </div>
 
@@ -118,7 +94,7 @@
 </template>
 
 <script setup lang="ts">
-import { computed, ref } from 'vue'
+import { computed, onMounted, onUnmounted, ref } from 'vue'
 
 const slides = [
   {
@@ -136,11 +112,15 @@ const slides = [
 const currentSlide = ref(0)
 const activeSlide = computed(() => slides[currentSlide.value] ?? slides[0])
 
-const nextSlide = () => {
-  currentSlide.value = (currentSlide.value + 1) % slides.length
-}
+let timer: ReturnType<typeof setInterval> | null = null
 
-const prevSlide = () => {
-  currentSlide.value = (currentSlide.value - 1 + slides.length) % slides.length
-}
+onMounted(() => {
+  timer = setInterval(() => {
+    currentSlide.value = (currentSlide.value + 1) % slides.length
+  }, 5000)
+})
+
+onUnmounted(() => {
+  if (timer) clearInterval(timer)
+})
 </script>

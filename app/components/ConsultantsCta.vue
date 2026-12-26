@@ -10,18 +10,18 @@
             Stuck on your topic, data or write-up? We are here to guide you.
           </p>
           <div class="flex flex-wrap items-center gap-3">
-            <a
-              href="#contact"
+            <NuxtLink
+              to="/contact"
               class="inline-flex items-center justify-center px-5 py-2.5 rounded-md bg-[#E5A93C] hover:bg-[#D4972B] text-[#0F213B] text-xs font-bold transition-colors"
             >
               Start your journey
-            </a>
-            <a
-              href="#contact"
+            </NuxtLink>
+            <NuxtLink
+              to="/contact"
               class="inline-flex items-center justify-center px-5 py-2.5 rounded-md border border-white/25 hover:bg-white/10 text-white text-xs font-semibold transition-colors"
             >
               Contact us
-            </a>
+            </NuxtLink>
           </div>
         </div>
 
