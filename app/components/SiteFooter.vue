@@ -77,11 +77,11 @@
           <div>
             <h3 class="font-bold uppercase tracking-wider text-white mb-4">EMRC</h3>
             <ul class="space-y-2 text-slate-300">
-              <li><a href="/#about" class="hover:text-white transition-colors">About us</a></li>
-              <li><a href="/#vision" class="hover:text-white transition-colors">Vision &amp; Mission</a></li>
+              <li><NuxtLink to="/case-studies" class="hover:text-white transition-colors">Case studies</NuxtLink></li>
+              <li><NuxtLink to="/resources" class="hover:text-white transition-colors">Free resources</NuxtLink></li>
               <li><NuxtLink to="/contact" class="hover:text-white transition-colors">Contact us</NuxtLink></li>
-              <li><a href="/#blog" class="hover:text-white transition-colors">All our articles</a></li>
-              <li><a href="/#training" class="hover:text-white transition-colors">Training schedule</a></li>
+              <li><NuxtLink to="/blog" class="hover:text-white transition-colors">All our articles</NuxtLink></li>
+              <li><NuxtLink to="/training" class="hover:text-white transition-colors">Training schedule</NuxtLink></li>
             </ul>
           </div>
 

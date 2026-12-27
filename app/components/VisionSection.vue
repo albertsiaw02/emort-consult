@@ -31,12 +31,12 @@
           </div>
         </div>
 
-        <a
-          href="#contact"
+        <NuxtLink
+          to="/case-studies"
           class="inline-flex items-center justify-center px-6 py-2.5 rounded-full bg-[#0F213B] hover:bg-[#19335A] text-white text-xs font-semibold transition-colors"
         >
           Work with us
-        </a>
+        </NuxtLink>
       </div>
 
       <!-- Right: Exact Geometric Africa Map -->

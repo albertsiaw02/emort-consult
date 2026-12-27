@@ -7,12 +7,12 @@
           Face-to-face group training at your convenience, preferably evenings or weekends. Participants receive a certificate of participation.
         </p>
       </div>
-      <a
-        href="#contact"
+      <NuxtLink
+        to="/training"
         class="shrink-0 inline-flex items-center justify-center px-5 py-2.5 rounded-md bg-[#E5A93C] hover:bg-[#D4972B] text-[#0F213B] text-xs font-bold transition-colors shadow-sm"
       >
         Ask about training
-      </a>
+      </NuxtLink>
     </div>
   </section>
 </template>

@@ -34,13 +34,13 @@
           <div class="flex flex-wrap items-center gap-3">
             <a
               href="#latest-posts"
-              class="px-5 py-2.5 bg-[#0F213B] hover:bg-[#19335A] text-white text-xs font-semibold transition-colors"
+              class="px-5 py-2.5 rounded-md bg-[#0F213B] hover:bg-[#19335A] text-white text-xs font-semibold transition-colors"
             >
               Learn more
             </a>
             <NuxtLink
               to="/contact"
-              class="px-5 py-2.5 border border-[#1D5BD6] text-[#1D5BD6] hover:bg-[#1D5BD6] hover:text-white text-xs font-semibold transition-colors"
+              class="px-5 py-2.5 rounded-md border border-[#1D5BD6] text-[#1D5BD6] hover:bg-[#1D5BD6] hover:text-white text-xs font-semibold transition-colors"
             >
               Book Coaching
             </NuxtLink>

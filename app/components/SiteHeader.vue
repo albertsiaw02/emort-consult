@@ -2,8 +2,8 @@
   <header class="fixed top-3 left-0 right-0 z-50 px-4 sm:px-6 pointer-events-none">
     <div class="max-w-6xl mx-auto flex items-center justify-between gap-4">
       <!-- Logo on its own (left) -->
-      <a
-        href="#home"
+      <NuxtLink
+        to="/"
         class="pointer-events-auto flex items-center gap-2 bg-white/95 backdrop-blur-md px-3.5 py-2 rounded-full border border-slate-200/80 shadow-sm shrink-0"
       >
         <span class="w-6 h-6 rounded-md bg-[#1D5BD6]/10 flex items-center justify-center text-[#1D5BD6]">
@@ -12,19 +12,19 @@
           </svg>
         </span>
         <span class="text-sm font-extrabold tracking-tight text-[#0F213B]">EMRC</span>
-      </a>
+      </NuxtLink>
 
         <!-- Compact Nav Pill on its own (center) -->
         <nav class="pointer-events-auto hidden md:flex items-center gap-5 bg-white/95 backdrop-blur-md px-5 py-2 rounded-full border border-slate-200/80 shadow-sm text-xs font-medium text-slate-600">
           <NuxtLink to="/" class="text-[#0F213B] font-semibold hover:text-[#1D5BD6] transition-colors">Home</NuxtLink>
           <a href="/#about" class="hover:text-[#1D5BD6] transition-colors">About</a>
           <div class="relative group">
-            <a href="/#services" class="inline-flex items-center gap-1 hover:text-[#1D5BD6] transition-colors">
+            <NuxtLink to="/services" class="inline-flex items-center gap-1 hover:text-[#1D5BD6] transition-colors">
               Services
               <svg class="w-3 h-3 text-slate-400 group-hover:text-[#1D5BD6] transition-colors" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
                 <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
               </svg>
-            </a>
+            </NuxtLink>
             <div class="absolute left-0 top-full mt-2 w-52 bg-white rounded-xl shadow-lg border border-slate-100 py-2 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-150">
               <NuxtLink to="/services" class="block px-4 py-1.5 text-xs text-slate-600 hover:bg-slate-50 hover:text-[#1D5BD6]">Thesis &amp; Dissertation Coaching</NuxtLink>
               <NuxtLink to="/services" class="block px-4 py-1.5 text-xs text-slate-600 hover:bg-slate-50 hover:text-[#1D5BD6]">Data Analysis Coaching</NuxtLink>
@@ -34,7 +34,7 @@
               <NuxtLink to="/services" class="block px-4 py-1.5 text-xs text-slate-600 hover:bg-slate-50 hover:text-[#1D5BD6]">Organisational Training</NuxtLink>
             </div>
           </div>
-          <a href="/#training" class="hover:text-[#1D5BD6] transition-colors">Training</a>
+          <NuxtLink to="/training" class="hover:text-[#1D5BD6] transition-colors">Training</NuxtLink>
           <NuxtLink to="/blog" class="hover:text-[#1D5BD6] transition-colors">Blog</NuxtLink>
           <NuxtLink to="/contact" class="hover:text-[#1D5BD6] transition-colors">Contact</NuxtLink>
         </nav>
@@ -94,7 +94,7 @@
       <NuxtLink to="/" @click="mobileOpen = false" class="block py-2 font-semibold text-[#0F213B]">Home</NuxtLink>
       <a href="/#about" @click="mobileOpen = false" class="block py-2 text-slate-600">About</a>
       <NuxtLink to="/services" @click="mobileOpen = false" class="block py-2 text-slate-600">Services</NuxtLink>
-      <a href="/#training" @click="mobileOpen = false" class="block py-2 text-slate-600">Training</a>
+      <NuxtLink to="/training" @click="mobileOpen = false" class="block py-2 text-slate-600">Training</NuxtLink>
       <NuxtLink to="/blog" @click="mobileOpen = false" class="block py-2 text-slate-600">Blog</NuxtLink>
       <NuxtLink to="/contact" @click="mobileOpen = false" class="block py-2 text-slate-600">Contact</NuxtLink>
     </div>
