@@ -30,7 +30,6 @@
 
       <!-- Right: About Copy -->
       <div>
-        <p class="text-xs font-semibold text-[#1D5BD6] mb-2">About EMRC</p>
         <h2 class="text-3xl sm:text-4xl font-extrabold text-[#0F213B] leading-tight mb-5">
           Research Support in Various Academic Disciplines
         </h2>

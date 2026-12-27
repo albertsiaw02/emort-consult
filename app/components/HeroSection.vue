@@ -22,9 +22,6 @@
           >
             <div class="max-w-6xl mx-auto px-4 sm:px-6 pt-16 pb-28 md:pt-20 md:pb-32">
               <div class="max-w-xl">
-                <p class="text-[11px] font-semibold tracking-[0.18em] uppercase text-slate-300 mb-3">
-                  {{ slide.eyebrow }}
-                </p>
                 <h1 class="text-4xl sm:text-5xl font-extrabold leading-[1.12] tracking-tight mb-4">
                   {{ slide.title }}
                 </h1>

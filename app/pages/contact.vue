@@ -24,9 +24,6 @@
     <!-- Contact Info 4 Cards -->
     <section class="py-16 bg-white">
       <div class="max-w-6xl mx-auto px-4 sm:px-6 text-center">
-        <p class="text-[11px] font-bold uppercase tracking-widest text-[#E5A93C] mb-2">
-          &bull; CONTACT INFO &bull;
-        </p>
         <h2 class="text-2xl sm:text-3xl font-extrabold text-[#0F213B] mb-2">
           <span class="text-[#1D5BD6]">Contact</span> &amp; Join Together
         </h2>
@@ -133,9 +130,6 @@
 
         <!-- Right: Form -->
         <div id="contact-form" class="lg:col-span-6">
-          <p class="text-[11px] font-bold uppercase tracking-widest text-[#E5A93C] mb-2">
-            &bull; CONTACT US &bull;
-          </p>
           <h2 class="text-2xl sm:text-3xl font-extrabold text-[#0F213B] mb-6">
             <span class="text-[#1D5BD6]">Reach</span> &amp; Get In Touch With Us !
           </h2>
@@ -183,7 +177,7 @@
 
             <button
               type="submit"
-              class="px-7 py-3 bg-[#E5A93C] hover:bg-[#D4972B] text-[#0F213B] text-xs font-extrabold uppercase tracking-wide transition-colors cursor-pointer"
+              class="px-7 py-3 rounded-md bg-[#E5A93C] hover:bg-[#D4972B] text-[#0F213B] text-xs font-extrabold uppercase tracking-wide transition-colors cursor-pointer"
             >
               SEND MESSAGE
             </button>

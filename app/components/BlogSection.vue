@@ -39,6 +39,15 @@
           </div>
         </article>
       </div>
+
+      <div class="text-center mt-10">
+        <NuxtLink
+          to="/resources"
+          class="inline-flex items-center justify-center px-6 py-2.5 rounded-md border border-[#0F213B] text-[#0F213B] hover:bg-[#0F213B] hover:text-white text-xs font-semibold transition-colors"
+        >
+          Browse Free Resources &rarr;
+        </NuxtLink>
+      </div>
     </div>
   </section>
 </template>
