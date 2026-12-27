@@ -191,6 +191,39 @@
       </div>
     </section>
 
+    <!-- What Happens Next Strip -->
+    <section class="py-16 bg-white border-t border-slate-100">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 text-center">
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-[#0F213B] mb-3">What Happens After You Reach Out?</h2>
+        <p class="text-xs sm:text-sm text-slate-500 max-w-xl mx-auto mb-10">
+          Our consultation process is simple, confidential, and tailored to your academic or organisational timeline.
+        </p>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 text-left">
+          <div class="p-6 border border-slate-200 bg-[#F8FAFC]">
+            <p class="text-xs font-extrabold text-[#1D5BD6] mb-2">01. Initial Review</p>
+            <h3 class="text-sm font-bold text-[#0F213B] mb-1.5">We Assess Your Needs</h3>
+            <p class="text-xs text-slate-600 leading-relaxed">
+              A senior consultant reviews your topic, dataset, or training request within 24 hours.
+            </p>
+          </div>
+          <div class="p-6 border border-slate-200 bg-[#F8FAFC]">
+            <p class="text-xs font-extrabold text-[#1D5BD6] mb-2">02. Discovery Call</p>
+            <h3 class="text-sm font-bold text-[#0F213B] mb-1.5">Agree Scope &amp; Schedule</h3>
+            <p class="text-xs text-slate-600 leading-relaxed">
+              We align on milestones, preferred evening or weekend sessions, and transparent pricing.
+            </p>
+          </div>
+          <div class="p-6 border border-slate-200 bg-[#F8FAFC]">
+            <p class="text-xs font-extrabold text-[#1D5BD6] mb-2">03. Mentorship Begins</p>
+            <h3 class="text-sm font-bold text-[#0F213B] mb-1.5">Work With Your Mentor</h3>
+            <p class="text-xs text-slate-600 leading-relaxed">
+              Start one-to-one coaching, data analysis walkthroughs, or group training with full confidentiality.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- Full-Width Map Placeholder -->
     <section class="w-full h-72 bg-[#D6DFEE] flex items-center justify-center border-t border-slate-200">
       <span class="text-xs font-medium text-slate-600">Map: EMRC Office Location</span>

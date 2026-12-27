@@ -78,14 +78,6 @@
           </div>
         </div>
       </div>
-
-      <!-- Pagination Dots -->
-      <div class="flex items-center justify-center gap-1.5 mt-8">
-        <span class="w-1.5 h-1.5 rounded-full bg-slate-300"></span>
-        <span class="w-1.5 h-1.5 rounded-full bg-[#0F213B]"></span>
-        <span class="w-1.5 h-1.5 rounded-full bg-slate-300"></span>
-        <span class="w-1.5 h-1.5 rounded-full bg-slate-300"></span>
-      </div>
     </div>
   </section>
 </template>
