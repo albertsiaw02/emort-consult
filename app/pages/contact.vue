@@ -1,5 +1,10 @@
 <template>
-  <div class="bg-white">
+  <div class="relative bg-white overflow-hidden">
+    <!-- Decorative circles & dots -->
+    <div class="absolute -left-24 top-[108vh] w-64 h-64 rounded-full border border-[#E88D82]/45 pointer-events-none"></div>
+    <div class="absolute -right-24 bottom-80 w-72 h-72 rounded-full border border-[#68C38E]/45 pointer-events-none"></div>
+    <span class="absolute top-[112vh] right-16 w-2.5 h-2.5 rounded-full bg-[#F5A623]/80 pointer-events-none"></span>
+    <span class="absolute bottom-96 left-14 w-2.5 h-2.5 rounded-full bg-[#19A9E5]/80 pointer-events-none"></span>
     <!-- Full-Screen Hero Banner with contacthero.jpg -->
     <section class="relative min-h-screen flex items-center justify-center text-white text-center overflow-hidden">
       <img

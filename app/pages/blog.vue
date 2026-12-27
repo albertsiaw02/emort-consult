@@ -1,5 +1,10 @@
 <template>
-  <div class="bg-white pt-20 pb-20">
+  <div class="relative bg-white pt-20 pb-20 overflow-hidden">
+    <!-- Decorative circles & dots -->
+    <div class="absolute -right-24 top-44 w-64 h-64 rounded-full border border-[#E88D82]/45 pointer-events-none"></div>
+    <div class="absolute -left-24 bottom-24 w-72 h-72 rounded-full border border-[#68C38E]/45 pointer-events-none"></div>
+    <span class="absolute top-36 left-12 w-2.5 h-2.5 rounded-full bg-[#F5A623]/80 pointer-events-none"></span>
+    <span class="absolute bottom-20 right-16 w-2.5 h-2.5 rounded-full bg-[#19A9E5]/80 pointer-events-none"></span>
     <!-- Category Filter Bar -->
     <div class="border-b border-slate-200 bg-white">
       <div class="max-w-6xl mx-auto px-4 sm:px-6 flex items-center gap-6 overflow-x-auto py-3 text-[11px] font-semibold uppercase tracking-wider text-slate-500">

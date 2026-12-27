@@ -30,9 +30,9 @@
             </p>
           </div>
           <div>
-            <a href="#contact" class="inline-flex items-center gap-1 text-xs font-semibold text-[#1D5BD6] hover:underline">
+            <NuxtLink to="/services" class="inline-flex items-center gap-1 text-xs font-semibold text-[#1D5BD6] hover:underline">
               Enquire <span aria-hidden="true">&rarr;</span>
-            </a>
+            </NuxtLink>
           </div>
         </div>
       </div>
