@@ -4,18 +4,41 @@
     <div class="absolute -right-24 bottom-40 w-72 h-72 rounded-full border border-[#68C38E]/45 pointer-events-none"></div>
     <span class="absolute bottom-24 right-16 w-2.5 h-2.5 rounded-full bg-[#19A9E5]/80 pointer-events-none"></span>
 
-    <!-- Hero -->
-    <section class="relative min-h-[55vh] flex items-center justify-center bg-[#0F213B] text-white text-center pt-20 pb-14">
-      <div class="max-w-4xl mx-auto px-4 sm:px-6">
-        <h1 class="text-4xl sm:text-5xl font-extrabold tracking-tight mb-4">Training &amp; Workshops</h1>
-        <p class="text-xs sm:text-sm text-slate-300 max-w-2xl mx-auto leading-relaxed">
-          Face-to-face group training at your convenience, preferably evenings or weekends. Every participant receives an official Certificate of Participation upon completion.
-        </p>
+    <!-- Editorial Hero Banner (matching Blog Hero) -->
+    <section class="max-w-6xl mx-auto px-4 sm:px-6 pt-24">
+      <div class="bg-[#E6F2F5] p-8 sm:p-12 grid grid-cols-1 md:grid-cols-12 gap-8 items-center">
+        <div class="md:col-span-7">
+          <h1 class="text-3xl sm:text-4xl font-extrabold text-[#0F213B] leading-tight mb-3">
+            Training &amp; Workshops
+          </h1>
+          <p class="text-xs sm:text-sm text-slate-600 leading-relaxed mb-6 max-w-lg">
+            Face-to-face group training at your convenience, preferably evenings or weekends. Every participant receives an official Certificate of Participation upon completion.
+          </p>
+          <div class="flex flex-wrap items-center gap-3">
+            <a
+              href="#cohorts"
+              class="px-5 py-2.5 rounded-md bg-[#0F213B] hover:bg-[#19335A] text-white text-xs font-semibold transition-colors"
+            >
+              View Cohorts
+            </a>
+            <NuxtLink
+              to="/contact"
+              class="px-5 py-2.5 rounded-md border border-[#1D5BD6] text-[#1D5BD6] hover:bg-[#1D5BD6] hover:text-white text-xs font-semibold transition-colors"
+            >
+              Reserve Seat
+            </NuxtLink>
+          </div>
+        </div>
+        <div class="md:col-span-5 flex justify-center">
+          <div class="w-full h-52 bg-[#D6DFEE] overflow-hidden">
+            <img src="~/assets/images/contacthero.jpg" alt="EMRC Training & Workshops" class="w-full h-full object-cover" />
+          </div>
+        </div>
       </div>
     </section>
 
     <!-- Upcoming Cohorts -->
-    <section class="py-16 max-w-6xl mx-auto px-4 sm:px-6">
+    <section id="cohorts" class="py-16 max-w-6xl mx-auto px-4 sm:px-6">
       <div class="text-center mb-10">
         <h2 class="text-2xl sm:text-3xl font-extrabold text-[#0F213B]">Upcoming Training Cohorts</h2>
         <div class="w-8 h-0.5 bg-[#E5A93C] mx-auto mt-3"></div>
